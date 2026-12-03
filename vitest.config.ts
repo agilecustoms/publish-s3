@@ -9,7 +9,7 @@ export default defineConfig({
         ...coverageConfigDefaults.exclude
       ],
       reporter: ['text'], // other: 'html', 'clover', 'json'
-      // measured on integration tests (npm run test-integration): unit tests cover only FileService
+      // measured on integration tests (npm run test-integration): unit tests cover only a part of the code
       thresholds: {
         lines: 90,
         branches: 80,

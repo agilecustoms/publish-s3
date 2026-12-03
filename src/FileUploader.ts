@@ -22,19 +22,24 @@ export class FileUploader {
       bucketDir += '/'
     }
 
-    const tags = devRelease ? 'Release=false' : 'Release=true'
     const files = this.fileService.listFiles(srcDir)
     const uploadPromises = versions.map(version =>
-      this.uploadDir(srcDir, files, bucket, `${bucketDir}${service}/${version}`, tags)
+      this.uploadDir(srcDir, files, bucket, `${bucketDir}${service}/${version}`, devRelease)
     )
     await Promise.all(uploadPromises)
     core.info('Upload complete')
   }
 
-  private async uploadDir(srcDir: string, files: FileInfo[], bucket: string, bucketDir: string, tags: string = ''): Promise<void> {
-    await this.deleteObjectsInDir(files, bucket, bucketDir)
+  private async uploadDir(
+    srcDir: string, files: FileInfo[], bucket: string, bucketDir: string, devRelease: boolean
+  ): Promise<void> {
+    // dev-release role can't delete, old files expire by lifecycle rule
+    if (!devRelease) {
+      await this.deleteObjectsInDir(files, bucket, bucketDir)
+    }
 
-    core.info(`Uploading ${srcDir}/* to ${bucket}/${bucketDir}${tags ? ` with tags ${tags}` : ''}`)
+    const tags = devRelease ? 'Release=false' : 'Release=true'
+    core.info(`Uploading ${srcDir}/* to ${bucket}/${bucketDir} with tags ${tags}`)
 
     for (const file of files) {
       core.debug(`uploading ${file.relativePath}`)
@@ -46,10 +51,8 @@ export class FileUploader {
         Bucket: bucket,
         Key: `${bucketDir}/${file.relativePath}`,
         Body: file.content,
-        ContentType: file.contentType
-      }
-      if (tags.length > 0) {
-        input.Tagging = tags
+        ContentType: file.contentType,
+        Tagging: tags
       }
       const output = await this.s3Client.send(new PutObjectCommand(input))
       this.assertStatusCode(output, `Failed to upload ${file.relativePath}`)
