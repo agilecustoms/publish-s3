@@ -4,7 +4,7 @@ import {
   PutObjectCommand,
   DeleteObjectsCommand,
   ListObjectsV2Command,
-  type PutObjectCommandInput, type ObjectIdentifier
+  type _Object, type PutObjectCommandInput, type ObjectIdentifier
 } from '@aws-sdk/client-s3'
 import type { MetadataBearer } from '@smithy/types/dist-types/response'
 import { type FileInfo, FileService } from './FileService'
@@ -17,7 +17,7 @@ export class FileUploader {
 
   public async upload(srcDir: string, bucket: string, bucketDir: string, service: string, rawVersions: string,
     devRelease: boolean): Promise<void> {
-    const versions = rawVersions.trim().split(' ').map(v => v.trim())
+    const versions = rawVersions.trim().split(/\s+/)
     if (bucketDir && !bucketDir.endsWith('/')) {
       bucketDir += '/'
     }
@@ -52,24 +52,31 @@ export class FileUploader {
         input.Tagging = tags
       }
       const output = await this.s3Client.send(new PutObjectCommand(input))
-      this.assertStatusCode(output, `Failed to upload ${file}`)
+      this.assertStatusCode(output, `Failed to upload ${file.relativePath}`)
     }
   }
 
   private async deleteObjectsInDir(newFiles: FileInfo[], bucket: string, bucketDir: string): Promise<void> {
     const prefix = `${bucketDir}/`
-    const listCommand = new ListObjectsV2Command({
-      Bucket: bucket,
-      Prefix: prefix
-    })
-    const listOutput = await this.s3Client.send(listCommand)
-    this.assertStatusCode(listOutput, `Failed to list ${bucket}/${bucketDir}`)
+    // page has up to 1000 objects, same as the limit of DeleteObjects
+    let continuationToken: string | undefined
+    do {
+      const listCommand: ListObjectsV2Command = new ListObjectsV2Command({
+        Bucket: bucket,
+        Prefix: prefix,
+        ContinuationToken: continuationToken
+      })
+      const listOutput = await this.s3Client.send(listCommand)
+      this.assertStatusCode(listOutput, `Failed to list ${bucket}/${bucketDir}`)
+      continuationToken = listOutput.NextContinuationToken
+      await this.deleteObjects(listOutput.Contents ?? [], newFiles, bucket, bucketDir)
+    } while (continuationToken)
+  }
 
-    const contents = listOutput.Contents
-    if (!contents) {
-      return
-    }
-    const prefixLength = prefix.length
+  private async deleteObjects(
+    contents: _Object[], newFiles: FileInfo[], bucket: string, bucketDir: string
+  ): Promise<void> {
+    const prefixLength = `${bucketDir}/`.length
     const newFilesSet = new Set(newFiles.map(file => file.relativePath))
     const keysToDelete: ObjectIdentifier[] = contents
       .filter((obj) => {
