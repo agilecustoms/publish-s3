@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.15](https://github.com/agilecustoms/publish-s3/compare/v2.2.14...v2.2.15) (2026-12-03)
+
+### Bug Fixes
+
+* delete old files from all list pages, split versions by any whitespace, file name in error message ([cdc50c9](https://github.com/agilecustoms/publish-s3/commit/cdc50c909d53c7f14c18d88a5367fe0a19ab1351))
+
+
 ## [2.2.14](https://github.com/agilecustoms/publish-s3/compare/v2.2.13...v2.2.14) (2026-12-03)
 
 ### Documentation
