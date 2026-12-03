@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.14](https://github.com/agilecustoms/publish-s3/compare/v2.2.13...v2.2.14) (2026-12-03)
+
+### Documentation
+
+* AGENTS.md sections in rule 003 order [skip ci] ([dc62635](https://github.com/agilecustoms/publish-s3/commit/dc626352ed495525a2888e365e7687335134d857))
+* AGENTS.md with how changes reach users [skip ci] ([ffc77dd](https://github.com/agilecustoms/publish-s3/commit/ffc77dd1543f93df98565bc7488018544f2fcf40))
+
+### Miscellaneous
+
+* @types/mime-types is a dev dependency ([c8f5ae3](https://github.com/agilecustoms/publish-s3/commit/c8f5ae3548e830c87486993a23178a62694a7ea0))
+
+
 ## [2.2.13](https://github.com/agilecustoms/publish-s3/compare/v2.2.12...v2.2.13) (2026-11-27)
 
 ### Dependencies update
