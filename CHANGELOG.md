@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.16](https://github.com/agilecustoms/publish-s3/compare/v2.2.15...v2.2.16) (2026-12-03)
+
+### Bug Fixes
+
+* dev-release does not delete old files, its role has no permission to ([8305b7b](https://github.com/agilecustoms/publish-s3/commit/8305b7b6a154b7140f67914bbc6a28e282089018))
+
+
 ## [2.2.15](https://github.com/agilecustoms/publish-s3/compare/v2.2.14...v2.2.15) (2026-12-03)
 
 ### Bug Fixes
