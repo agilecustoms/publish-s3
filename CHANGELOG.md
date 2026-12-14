@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.17](https://github.com/agilecustoms/publish-s3/compare/v2.2.16...v2.2.17) (2026-12-14)
+
+### Dependencies update
+
+* bundle with esbuild instead of ncc (faster build, ~13% smaller dist/index.js) ([939c6f8](https://github.com/agilecustoms/publish-s3/commit/939c6f88fd2ac7cd84be0ad192949a19d4ddc73c))
+
+
 ## [2.2.16](https://github.com/agilecustoms/publish-s3/compare/v2.2.15...v2.2.16) (2026-12-03)
 
 ### Bug Fixes
