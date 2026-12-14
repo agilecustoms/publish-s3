@@ -13,7 +13,7 @@ Main features:
 
 ## Tech summary
 
-- Language: TypeScript built to single JS file `dist/index.js` with ncc and committed in as part of release action
+- Language: TypeScript built to single JS file `dist/index.js` with esbuild (`esbuild.mjs`) and committed in as part of release action
 - Runtime: GitHub Actions runner, Node.js 24
 - Artifact: git tag `v{version}` and floating tags `v{major}.{minor}`, created by CI on push to `main`
 
