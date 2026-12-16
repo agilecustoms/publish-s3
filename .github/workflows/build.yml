@@ -75,7 +75,7 @@ jobs:
         run: |
           docker run -d --name localstack -p 4566:4566 -e LOCALSTACK_AUTH_TOKEN localstack/localstack:latest
           for _ in $(seq 1 60); do
-            curl -s http://localhost:4566/_localstack/health | grep -Eq '"s3": ?"(available|running)"' && exit 0
+            grep -Eq '"s3": ?"(available|running)"' <<< "$(curl -s http://localhost:4566/_localstack/health)" && exit 0
             sleep 2
           done
           echo "LocalStack did not start"; docker logs localstack; exit 1
