@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.20](https://github.com/agilecustoms/publish-s3/compare/v2.2.19...v2.2.20) (2026-12-16)
+
+### Dependencies update
+
+* LocalStack health check without grep -q in a pipe (shellcheck SC2337) ([8d8b8ca](https://github.com/agilecustoms/publish-s3/commit/8d8b8ca1fcf96ab5474ba40e977066e437dd3fb6))
+* release with GitHub App instead of PAT GH_PUBLIC_RELEASES_TOKEN ([9776116](https://github.com/agilecustoms/publish-s3/commit/977611687493a27455d27ba81e8277679ce7167d))
+
+
 ## [2.2.19](https://github.com/agilecustoms/publish-s3/compare/v2.2.18...v2.2.19) (2026-12-16)
 
 ### Dependencies update
