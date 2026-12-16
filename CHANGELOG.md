@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.21](https://github.com/agilecustoms/publish-s3/compare/v2.2.20...v2.2.21) (2026-12-16)
+
+### Miscellaneous
+
+* update dependencies ([2beddaf](https://github.com/agilecustoms/publish-s3/commit/2beddafa28f75cc2ba3492910d0aee4d346f6322))
+
+
 ## [2.2.20](https://github.com/agilecustoms/publish-s3/compare/v2.2.19...v2.2.20) (2026-12-16)
 
 ### Dependencies update

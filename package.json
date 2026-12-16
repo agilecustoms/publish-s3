@@ -1,6 +1,6 @@
 {
   "name": "publish-s3",
-  "version": "2.2.20",
+  "version": "2.2.21",
   "private": true,
   "description": "Publish (upload) files from ./s3 directory to AWS S3",
   "keywords": [
