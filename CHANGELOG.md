@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.19](https://github.com/agilecustoms/publish-s3/compare/v2.2.18...v2.2.19) (2026-12-16)
+
+### Dependencies update
+
+* distinct CI job summary titles per test kind ([8cd436c](https://github.com/agilecustoms/publish-s3/commit/8cd436c57e0c7be6d572e197b5ca2adb8eddd132))
+
+
 ## [2.2.18](https://github.com/agilecustoms/publish-s3/compare/v2.2.17...v2.2.18) (2026-12-15)
 
 ### Miscellaneous
