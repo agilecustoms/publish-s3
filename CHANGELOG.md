@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.23](https://github.com/agilecustoms/publish-s3/compare/v2.2.22...v2.2.23) (2026-12-17)
+
+### Dependencies update
+
+* alias createRequire in the esbuild banner, a dependency may import the same name ([481cf91](https://github.com/agilecustoms/publish-s3/commit/481cf91cb6838994fe69439d151e7aa153d1b190))
+
+
 ## [2.2.22](https://github.com/agilecustoms/publish-s3/compare/v2.2.21...v2.2.22) (2026-12-17)
 
 ### Dependencies update
