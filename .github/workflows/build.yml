@@ -51,7 +51,7 @@ jobs:
     needs: Build
     runs-on: ubuntu-latest # has docker
     permissions:
-      contents: read # required for actions/checkout
+      contents: read
     env: # used by AWS CLI in verify steps and by AWS SDK in the action (AWS_ENDPOINT_URL)
       AWS_ENDPOINT_URL: http://s3.localhost.localstack.cloud:4566 # *.localhost.localstack.cloud resolves to 127.0.0.1
       AWS_REGION: us-east-1
