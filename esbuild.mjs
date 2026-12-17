@@ -9,6 +9,8 @@ await build({
   platform: 'node',
   target: 'node24',
   format: 'esm',
-  // CommonJS dependencies call require(), which ES modules don't have
-  banner: { js: 'import { createRequire } from \'node:module\'; const require = createRequire(import.meta.url);' },
+  // CommonJS dependencies call require(), which ES modules don't have. Alias: a dependency may import createRequire too
+  banner: {
+    js: 'import { createRequire as createRequire_ } from \'node:module\'; const require = createRequire_(import.meta.url);'
+  },
 })
