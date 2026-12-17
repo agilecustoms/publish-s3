@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.22](https://github.com/agilecustoms/publish-s3/compare/v2.2.21...v2.2.22) (2026-12-17)
+
+### Dependencies update
+
+* Node version in .node-version, workflow reads it via node-version-file ([eae8a0e](https://github.com/agilecustoms/publish-s3/commit/eae8a0ee5d14414a7958df3921b7672a13e29e7d))
+
+
 ## [2.2.21](https://github.com/agilecustoms/publish-s3/compare/v2.2.20...v2.2.21) (2026-12-16)
 
 ### Miscellaneous
