@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.24](https://github.com/agilecustoms/publish-s3/compare/v2.2.23...v2.2.24) (2026-12-18)
+
+### Build System
+
+* .release.yml replaces .releaserc.json, release@beta ([1844277](https://github.com/agilecustoms/publish-s3/commit/184427759c15d421f283e69634d46262e37f3a45))
+* drop the comment on contents: read [skip ci] ([c3d63e6](https://github.com/agilecustoms/publish-s3/commit/c3d63e6c6109880ce674bc7e66e440c23901d3d9))
+
+
 ## [2.2.23](https://github.com/agilecustoms/publish-s3/compare/v2.2.22...v2.2.23) (2026-12-17)
 
 ### Dependencies update
