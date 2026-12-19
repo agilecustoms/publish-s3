@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.25](https://github.com/agilecustoms/publish-s3/compare/v2.2.24...v2.2.25) (2026-12-19)
+
+### Build System
+
+* release@v6 instead of the beta channel ([e64479f](https://github.com/agilecustoms/publish-s3/commit/e64479f696d44169b01867ade6690a76814848b5))
+
+
 ## [2.2.24](https://github.com/agilecustoms/publish-s3/compare/v2.2.23...v2.2.24) (2026-12-18)
 
 ### Build System
