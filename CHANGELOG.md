@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.26](https://github.com/agilecustoms/publish-s3/compare/v2.2.25...v2.2.26) (2026-12-19)
+
+### Miscellaneous
+
+* release@beta to test release v7 ([ac46634](https://github.com/agilecustoms/publish-s3/commit/ac46634a1a753e372d07ca533c17f0594f43f2c5))
+
+
 ## [2.2.25](https://github.com/agilecustoms/publish-s3/compare/v2.2.24...v2.2.25) (2026-12-19)
 
 ### Build System
