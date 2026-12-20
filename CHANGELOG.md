@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.28](https://github.com/agilecustoms/publish-s3/compare/v2.2.27...v2.2.28) (2026-12-20)
+
+### Build System
+
+* **deps:** update dependencies ([9eea0a5](https://github.com/agilecustoms/publish-s3/commit/9eea0a54621c385a59ac2dcb0fb76a2a0659e6bb))
+
+
 ## [2.2.27](https://github.com/agilecustoms/publish-s3/compare/v2.2.26...v2.2.27) (2026-12-20)
 
 ### Miscellaneous
