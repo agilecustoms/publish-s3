@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.27](https://github.com/agilecustoms/publish-s3/compare/v2.2.26...v2.2.27) (2026-12-20)
+
+### Miscellaneous
+
+* list files with explicit encoding instead of a cast ([4ffed54](https://github.com/agilecustoms/publish-s3/commit/4ffed549ea170959721308de311c36375d242d24))
+
+
 ## [2.2.26](https://github.com/agilecustoms/publish-s3/compare/v2.2.25...v2.2.26) (2026-12-19)
 
 ### Miscellaneous
