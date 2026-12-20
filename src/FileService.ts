@@ -4,7 +4,7 @@ import mime from 'mime-types'
 export class FileService {
   public listFiles(dir: string): FileInfo[] {
     const fileInfos: FileInfo[] = []
-    const relativeFilePaths: string[] = fs.readdirSync(dir, { recursive: true }) as string[]
+    const relativeFilePaths = fs.readdirSync(dir, { recursive: true, encoding: 'utf8' })
     for (const relativePath of relativeFilePaths) {
       const fullPath = `${dir}/${relativePath}`
       if (!fs.statSync(fullPath).isFile()) continue
