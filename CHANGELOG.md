@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.29](https://github.com/agilecustoms/publish-s3/compare/v2.2.28...v2.2.29) (2026-12-21)
+
+### Build System
+
+* lefthook.yml maps changed files to lint and test targets ([d32871a](https://github.com/agilecustoms/publish-s3/commit/d32871a98fc36b64b31c88e939a628814f677c1b))
+* lint target renamed to lint-app [skip ci] ([e7dddee](https://github.com/agilecustoms/publish-s3/commit/e7dddee6f57853391dd3fbf8d506d47b112ef9d2))
+
+
 ## [2.2.28](https://github.com/agilecustoms/publish-s3/compare/v2.2.27...v2.2.28) (2026-12-20)
 
 ### Build System
