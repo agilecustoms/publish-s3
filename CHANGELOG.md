@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.30](https://github.com/agilecustoms/publish-s3/compare/v2.2.29...v2.2.30) (2026-12-26)
+
+### Miscellaneous
+
+* release@v7 instead of the beta channel ([4bcb65c](https://github.com/agilecustoms/publish-s3/commit/4bcb65cbddc850514aab7b0c296fadc3bf65d72d))
+
+
 ## [2.2.29](https://github.com/agilecustoms/publish-s3/compare/v2.2.28...v2.2.29) (2026-12-21)
 
 ### Build System
