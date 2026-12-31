@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.31](https://github.com/agilecustoms/publish-s3/compare/v2.2.30...v2.2.31) (2026-12-31)
+
+### Build System
+
+* enable noImplicitOverride and noFallthroughCasesInSwitch in tsconfig ([b083209](https://github.com/agilecustoms/publish-s3/commit/b083209f30f70866a7a0875a0da6b974fcd6a376))
+
+
 ## [2.2.30](https://github.com/agilecustoms/publish-s3/compare/v2.2.29...v2.2.30) (2026-12-26)
 
 ### Miscellaneous
